@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom palette matching the Fixly shield color and premium twilight dark themes */
+  --color-brand-gold: #FABE15;
+  --color-brand-gold-bright: #FFD45F;
+  --color-brand-gold-dark: #C69205;
+  --color-brand-navy: #0A1128;
+  --color-brand-navy-light: #1C2541;
+  --color-brand-navy-dark: #020617;
+  --color-matte-black: #0B0F19;
+  --color-matte-card: #121824;
+}
+
+/* Custom background animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    transform: scale(1) translate(0px, 0px);
+    opacity: 0.15;
+  }
+  50% {
+    transform: scale(1.15) translate(20px, -20px);
+    opacity: 0.25;
+  }
+}
+
+@keyframes pulseGlowGold {
+  0%, 100% {
+    transform: scale(1) translate(0px, 0px);
+    opacity: 0.08;
+  }
+  50% {
+    transform: scale(1.1) translate(-20px, 20px);
+    opacity: 0.15;
+  }
+}
+
+.animate-glow-navy {
+  animation: pulseGlow 12s infinite alternate ease-in-out;
+}
+
+.animate-glow-gold {
+  animation: pulseGlowGold 16s infinite alternate ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+::-webkit-scrollbar-thumb {
+  background: #1C2541;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FABE15;
+}
+
+/* Glassmorphism backgrounds */
+.glass-panel {
+  background: rgba(18, 24, 36, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(250, 190, 21, 0.1);
+}
+
+.glass-panel-heavy {
+  background: rgba(10, 17, 40, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(250, 190, 21, 0.15);
+}
+
+.glass-panel-glow {
+  background: rgba(18, 24, 36, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(250, 190, 21, 0.25);
+  box-shadow: 0 0 20px rgba(250, 190, 21, 0.08);
+}
+
+/* Hide main scroll bar during loading */
+body.no-scroll {
+  overflow: hidden;
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px rgba(250, 190, 21, 0.35);
+  }
+  .box-glow {
+    box-shadow: 0 0 25px rgba(250, 190, 21, 0.15);
+  }
+}

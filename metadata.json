@@ -1,0 +1,6 @@
+{
+  "name": "FIXLY",
+  "description": "Premium Quality Assurance, Quality Control, Inventory Logistics, and Trusted Repair Solutions Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
